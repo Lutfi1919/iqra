@@ -1,0 +1,28 @@
+@import "tailwindcss";
+@import "flowbite-react/plugin/tailwindcss";
+@source "../.flowbite-react/class-list.json";
+
+@font-face {
+    font-family: Dream Avenue;
+    src: url("../src/assets/fonts/DreamAvenue.ttf");
+    
+}
+
+@font-face {
+    font-family: Philosopher;
+    color: #818181;
+    src: url("../src/assets/fonts/Philosopher-Regular.ttf");
+}
+
+@theme {
+    --font-avenue: Dream Avenue, "sans-serif";
+    --font-philosopher: Philosopher, "monospace";
+}
+
+.arabic {
+    font-family: 'Times New Roman', Times, serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
